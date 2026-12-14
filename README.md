@@ -19,7 +19,7 @@ A responsive Tip & Bill Splitter built with React, Vite, and Tailwind CSS.
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/react-tip-bill-splitter.git
+   git clone https://github.com/zai-bae/react-tip-bill-splitter
    cd react-tip-bill-splitter
    ```
 2. Install dependencies:
